@@ -14,7 +14,7 @@ import {
 } from 'lucide-react'
 import { supabase } from './supabaseClient'
 
-const WHATSAPP_NUMBER = '5491100000000' // Reemplazá por tu número real sin + ni espacios
+const WHATSAPP_NUMBER = '5491138251829' 
 
 const INITIAL_SERVICES = [
   { name: 'Diagnóstico general', description: 'Revisión de hardware, temperaturas y disco', price: 15000 },
